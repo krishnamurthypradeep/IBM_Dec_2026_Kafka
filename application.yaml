@@ -2,6 +2,8 @@ spring:
   application:
     name: kafka-producer-demo
   kafka:
+    template:
+      default-topic: ${app.kafka.topic.orders}
     bootstrap-servers:
       - localhost:19092
       - localhost:19093
@@ -17,5 +19,13 @@ spring:
         max.in.flight.requests.per.connection: 5
         linger.ms: 0
         buffer.memory: 67108864
-        
+server:
+  port: 8888
+app:
+  kafka:
+    topic:
+      orders: springboot-orders
+      partitions: 3
+      replicas: 3
+
 
