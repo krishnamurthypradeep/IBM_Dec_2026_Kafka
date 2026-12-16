@@ -1,0 +1,9502 @@
+[
+  {
+    "orderId": 1,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:00"
+  },
+  {
+    "orderId": 2,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:01"
+  },
+  {
+    "orderId": 3,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:02"
+  },
+  {
+    "orderId": 4,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:03"
+  },
+  {
+    "orderId": 5,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:04"
+  },
+  {
+    "orderId": 6,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:05"
+  },
+  {
+    "orderId": 7,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:06"
+  },
+  {
+    "orderId": 8,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:07"
+  },
+  {
+    "orderId": 9,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:08"
+  },
+  {
+    "orderId": 10,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:09"
+  },
+  {
+    "orderId": 11,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:10"
+  },
+  {
+    "orderId": 12,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:11"
+  },
+  {
+    "orderId": 13,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:12"
+  },
+  {
+    "orderId": 14,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:13"
+  },
+  {
+    "orderId": 15,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:14"
+  },
+  {
+    "orderId": 16,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:15"
+  },
+  {
+    "orderId": 17,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:16"
+  },
+  {
+    "orderId": 18,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:17"
+  },
+  {
+    "orderId": 19,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:18"
+  },
+  {
+    "orderId": 20,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:19"
+  },
+  {
+    "orderId": 21,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:20"
+  },
+  {
+    "orderId": 22,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:21"
+  },
+  {
+    "orderId": 23,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:22"
+  },
+  {
+    "orderId": 24,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:23"
+  },
+  {
+    "orderId": 25,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:24"
+  },
+  {
+    "orderId": 26,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:25"
+  },
+  {
+    "orderId": 27,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:26"
+  },
+  {
+    "orderId": 28,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:27"
+  },
+  {
+    "orderId": 29,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:28"
+  },
+  {
+    "orderId": 30,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:29"
+  },
+  {
+    "orderId": 31,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:30"
+  },
+  {
+    "orderId": 32,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:31"
+  },
+  {
+    "orderId": 33,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:32"
+  },
+  {
+    "orderId": 34,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:33"
+  },
+  {
+    "orderId": 35,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:34"
+  },
+  {
+    "orderId": 36,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:35"
+  },
+  {
+    "orderId": 37,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:36"
+  },
+  {
+    "orderId": 38,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:37"
+  },
+  {
+    "orderId": 39,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:38"
+  },
+  {
+    "orderId": 40,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:39"
+  },
+  {
+    "orderId": 41,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:40"
+  },
+  {
+    "orderId": 42,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:41"
+  },
+  {
+    "orderId": 43,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:42"
+  },
+  {
+    "orderId": 44,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:43"
+  },
+  {
+    "orderId": 45,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:44"
+  },
+  {
+    "orderId": 46,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:45"
+  },
+  {
+    "orderId": 47,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:46"
+  },
+  {
+    "orderId": 48,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:47"
+  },
+  {
+    "orderId": 49,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:48"
+  },
+  {
+    "orderId": 50,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:49"
+  },
+  {
+    "orderId": 51,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:50"
+  },
+  {
+    "orderId": 52,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:51"
+  },
+  {
+    "orderId": 53,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:52"
+  },
+  {
+    "orderId": 54,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:53"
+  },
+  {
+    "orderId": 55,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:54"
+  },
+  {
+    "orderId": 56,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:55"
+  },
+  {
+    "orderId": 57,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:56"
+  },
+  {
+    "orderId": 58,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:57"
+  },
+  {
+    "orderId": 59,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:58"
+  },
+  {
+    "orderId": 60,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:59"
+  },
+  {
+    "orderId": 61,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:00"
+  },
+  {
+    "orderId": 62,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:01"
+  },
+  {
+    "orderId": 63,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:02"
+  },
+  {
+    "orderId": 64,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:03"
+  },
+  {
+    "orderId": 65,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:04"
+  },
+  {
+    "orderId": 66,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:05"
+  },
+  {
+    "orderId": 67,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:06"
+  },
+  {
+    "orderId": 68,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:07"
+  },
+  {
+    "orderId": 69,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:08"
+  },
+  {
+    "orderId": 70,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:09"
+  },
+  {
+    "orderId": 71,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:10"
+  },
+  {
+    "orderId": 72,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:11"
+  },
+  {
+    "orderId": 73,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:12"
+  },
+  {
+    "orderId": 74,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:13"
+  },
+  {
+    "orderId": 75,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:14"
+  },
+  {
+    "orderId": 76,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:15"
+  },
+  {
+    "orderId": 77,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:16"
+  },
+  {
+    "orderId": 78,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:17"
+  },
+  {
+    "orderId": 79,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:18"
+  },
+  {
+    "orderId": 80,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:19"
+  },
+  {
+    "orderId": 81,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:20"
+  },
+  {
+    "orderId": 82,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:21"
+  },
+  {
+    "orderId": 83,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:22"
+  },
+  {
+    "orderId": 84,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:23"
+  },
+  {
+    "orderId": 85,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:24"
+  },
+  {
+    "orderId": 86,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:25"
+  },
+  {
+    "orderId": 87,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:26"
+  },
+  {
+    "orderId": 88,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:27"
+  },
+  {
+    "orderId": 89,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:28"
+  },
+  {
+    "orderId": 90,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:29"
+  },
+  {
+    "orderId": 91,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:30"
+  },
+  {
+    "orderId": 92,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:31"
+  },
+  {
+    "orderId": 93,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:32"
+  },
+  {
+    "orderId": 94,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:33"
+  },
+  {
+    "orderId": 95,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:34"
+  },
+  {
+    "orderId": 96,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:35"
+  },
+  {
+    "orderId": 97,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:36"
+  },
+  {
+    "orderId": 98,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:37"
+  },
+  {
+    "orderId": 99,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:38"
+  },
+  {
+    "orderId": 100,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:39"
+  },
+  {
+    "orderId": 101,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:40"
+  },
+  {
+    "orderId": 102,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:41"
+  },
+  {
+    "orderId": 103,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:42"
+  },
+  {
+    "orderId": 104,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:43"
+  },
+  {
+    "orderId": 105,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:44"
+  },
+  {
+    "orderId": 106,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:45"
+  },
+  {
+    "orderId": 107,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:46"
+  },
+  {
+    "orderId": 108,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:47"
+  },
+  {
+    "orderId": 109,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:48"
+  },
+  {
+    "orderId": 110,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:49"
+  },
+  {
+    "orderId": 111,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:50"
+  },
+  {
+    "orderId": 112,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:51"
+  },
+  {
+    "orderId": 113,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:52"
+  },
+  {
+    "orderId": 114,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:53"
+  },
+  {
+    "orderId": 115,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:54"
+  },
+  {
+    "orderId": 116,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:55"
+  },
+  {
+    "orderId": 117,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:56"
+  },
+  {
+    "orderId": 118,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:57"
+  },
+  {
+    "orderId": 119,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:58"
+  },
+  {
+    "orderId": 120,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:01:59"
+  },
+  {
+    "orderId": 121,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:00"
+  },
+  {
+    "orderId": 122,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:01"
+  },
+  {
+    "orderId": 123,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:02"
+  },
+  {
+    "orderId": 124,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:03"
+  },
+  {
+    "orderId": 125,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:04"
+  },
+  {
+    "orderId": 126,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:05"
+  },
+  {
+    "orderId": 127,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:06"
+  },
+  {
+    "orderId": 128,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:07"
+  },
+  {
+    "orderId": 129,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:08"
+  },
+  {
+    "orderId": 130,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:09"
+  },
+  {
+    "orderId": 131,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:10"
+  },
+  {
+    "orderId": 132,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:11"
+  },
+  {
+    "orderId": 133,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:12"
+  },
+  {
+    "orderId": 134,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:13"
+  },
+  {
+    "orderId": 135,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:14"
+  },
+  {
+    "orderId": 136,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:15"
+  },
+  {
+    "orderId": 137,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:16"
+  },
+  {
+    "orderId": 138,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:17"
+  },
+  {
+    "orderId": 139,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:18"
+  },
+  {
+    "orderId": 140,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:19"
+  },
+  {
+    "orderId": 141,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:20"
+  },
+  {
+    "orderId": 142,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:21"
+  },
+  {
+    "orderId": 143,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:22"
+  },
+  {
+    "orderId": 144,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:23"
+  },
+  {
+    "orderId": 145,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:24"
+  },
+  {
+    "orderId": 146,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:25"
+  },
+  {
+    "orderId": 147,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:26"
+  },
+  {
+    "orderId": 148,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:27"
+  },
+  {
+    "orderId": 149,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:28"
+  },
+  {
+    "orderId": 150,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:29"
+  },
+  {
+    "orderId": 151,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:30"
+  },
+  {
+    "orderId": 152,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:31"
+  },
+  {
+    "orderId": 153,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:32"
+  },
+  {
+    "orderId": 154,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:33"
+  },
+  {
+    "orderId": 155,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:34"
+  },
+  {
+    "orderId": 156,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:35"
+  },
+  {
+    "orderId": 157,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:36"
+  },
+  {
+    "orderId": 158,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:37"
+  },
+  {
+    "orderId": 159,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:38"
+  },
+  {
+    "orderId": 160,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:39"
+  },
+  {
+    "orderId": 161,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:40"
+  },
+  {
+    "orderId": 162,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:41"
+  },
+  {
+    "orderId": 163,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:42"
+  },
+  {
+    "orderId": 164,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:43"
+  },
+  {
+    "orderId": 165,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:44"
+  },
+  {
+    "orderId": 166,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:45"
+  },
+  {
+    "orderId": 167,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:46"
+  },
+  {
+    "orderId": 168,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:47"
+  },
+  {
+    "orderId": 169,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:48"
+  },
+  {
+    "orderId": 170,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:49"
+  },
+  {
+    "orderId": 171,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:50"
+  },
+  {
+    "orderId": 172,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:51"
+  },
+  {
+    "orderId": 173,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:52"
+  },
+  {
+    "orderId": 174,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:53"
+  },
+  {
+    "orderId": 175,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:54"
+  },
+  {
+    "orderId": 176,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:55"
+  },
+  {
+    "orderId": 177,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:56"
+  },
+  {
+    "orderId": 178,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:57"
+  },
+  {
+    "orderId": 179,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:58"
+  },
+  {
+    "orderId": 180,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:02:59"
+  },
+  {
+    "orderId": 181,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:00"
+  },
+  {
+    "orderId": 182,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:01"
+  },
+  {
+    "orderId": 183,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:02"
+  },
+  {
+    "orderId": 184,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:03"
+  },
+  {
+    "orderId": 185,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:04"
+  },
+  {
+    "orderId": 186,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:05"
+  },
+  {
+    "orderId": 187,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:06"
+  },
+  {
+    "orderId": 188,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:07"
+  },
+  {
+    "orderId": 189,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:08"
+  },
+  {
+    "orderId": 190,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:09"
+  },
+  {
+    "orderId": 191,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:10"
+  },
+  {
+    "orderId": 192,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:11"
+  },
+  {
+    "orderId": 193,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:12"
+  },
+  {
+    "orderId": 194,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:13"
+  },
+  {
+    "orderId": 195,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:14"
+  },
+  {
+    "orderId": 196,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:15"
+  },
+  {
+    "orderId": 197,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:16"
+  },
+  {
+    "orderId": 198,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:17"
+  },
+  {
+    "orderId": 199,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:18"
+  },
+  {
+    "orderId": 200,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:19"
+  },
+  {
+    "orderId": 201,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:20"
+  },
+  {
+    "orderId": 202,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:21"
+  },
+  {
+    "orderId": 203,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:22"
+  },
+  {
+    "orderId": 204,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:23"
+  },
+  {
+    "orderId": 205,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:24"
+  },
+  {
+    "orderId": 206,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:25"
+  },
+  {
+    "orderId": 207,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:26"
+  },
+  {
+    "orderId": 208,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:27"
+  },
+  {
+    "orderId": 209,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:28"
+  },
+  {
+    "orderId": 210,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:29"
+  },
+  {
+    "orderId": 211,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:30"
+  },
+  {
+    "orderId": 212,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:31"
+  },
+  {
+    "orderId": 213,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:32"
+  },
+  {
+    "orderId": 214,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:33"
+  },
+  {
+    "orderId": 215,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:34"
+  },
+  {
+    "orderId": 216,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:35"
+  },
+  {
+    "orderId": 217,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:36"
+  },
+  {
+    "orderId": 218,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:37"
+  },
+  {
+    "orderId": 219,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:38"
+  },
+  {
+    "orderId": 220,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:39"
+  },
+  {
+    "orderId": 221,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:40"
+  },
+  {
+    "orderId": 222,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:41"
+  },
+  {
+    "orderId": 223,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:42"
+  },
+  {
+    "orderId": 224,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:43"
+  },
+  {
+    "orderId": 225,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:44"
+  },
+  {
+    "orderId": 226,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:45"
+  },
+  {
+    "orderId": 227,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:46"
+  },
+  {
+    "orderId": 228,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:47"
+  },
+  {
+    "orderId": 229,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:48"
+  },
+  {
+    "orderId": 230,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:49"
+  },
+  {
+    "orderId": 231,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:50"
+  },
+  {
+    "orderId": 232,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:51"
+  },
+  {
+    "orderId": 233,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:52"
+  },
+  {
+    "orderId": 234,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:53"
+  },
+  {
+    "orderId": 235,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:54"
+  },
+  {
+    "orderId": 236,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:55"
+  },
+  {
+    "orderId": 237,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:56"
+  },
+  {
+    "orderId": 238,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:57"
+  },
+  {
+    "orderId": 239,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:58"
+  },
+  {
+    "orderId": 240,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:03:59"
+  },
+  {
+    "orderId": 241,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:00"
+  },
+  {
+    "orderId": 242,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:01"
+  },
+  {
+    "orderId": 243,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:02"
+  },
+  {
+    "orderId": 244,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:03"
+  },
+  {
+    "orderId": 245,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:04"
+  },
+  {
+    "orderId": 246,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:05"
+  },
+  {
+    "orderId": 247,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:06"
+  },
+  {
+    "orderId": 248,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:07"
+  },
+  {
+    "orderId": 249,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:08"
+  },
+  {
+    "orderId": 250,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:09"
+  },
+  {
+    "orderId": 251,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:10"
+  },
+  {
+    "orderId": 252,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:11"
+  },
+  {
+    "orderId": 253,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:12"
+  },
+  {
+    "orderId": 254,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:13"
+  },
+  {
+    "orderId": 255,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:14"
+  },
+  {
+    "orderId": 256,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:15"
+  },
+  {
+    "orderId": 257,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:16"
+  },
+  {
+    "orderId": 258,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:17"
+  },
+  {
+    "orderId": 259,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:18"
+  },
+  {
+    "orderId": 260,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:19"
+  },
+  {
+    "orderId": 261,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:20"
+  },
+  {
+    "orderId": 262,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:21"
+  },
+  {
+    "orderId": 263,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:22"
+  },
+  {
+    "orderId": 264,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:23"
+  },
+  {
+    "orderId": 265,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:24"
+  },
+  {
+    "orderId": 266,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:25"
+  },
+  {
+    "orderId": 267,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:26"
+  },
+  {
+    "orderId": 268,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:27"
+  },
+  {
+    "orderId": 269,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:28"
+  },
+  {
+    "orderId": 270,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:29"
+  },
+  {
+    "orderId": 271,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:30"
+  },
+  {
+    "orderId": 272,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:31"
+  },
+  {
+    "orderId": 273,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:32"
+  },
+  {
+    "orderId": 274,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:33"
+  },
+  {
+    "orderId": 275,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:34"
+  },
+  {
+    "orderId": 276,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:35"
+  },
+  {
+    "orderId": 277,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:36"
+  },
+  {
+    "orderId": 278,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:37"
+  },
+  {
+    "orderId": 279,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:38"
+  },
+  {
+    "orderId": 280,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:39"
+  },
+  {
+    "orderId": 281,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:40"
+  },
+  {
+    "orderId": 282,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:41"
+  },
+  {
+    "orderId": 283,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:42"
+  },
+  {
+    "orderId": 284,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:43"
+  },
+  {
+    "orderId": 285,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:44"
+  },
+  {
+    "orderId": 286,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:45"
+  },
+  {
+    "orderId": 287,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:46"
+  },
+  {
+    "orderId": 288,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:47"
+  },
+  {
+    "orderId": 289,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:48"
+  },
+  {
+    "orderId": 290,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:49"
+  },
+  {
+    "orderId": 291,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:50"
+  },
+  {
+    "orderId": 292,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:51"
+  },
+  {
+    "orderId": 293,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:52"
+  },
+  {
+    "orderId": 294,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:53"
+  },
+  {
+    "orderId": 295,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:54"
+  },
+  {
+    "orderId": 296,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:55"
+  },
+  {
+    "orderId": 297,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:56"
+  },
+  {
+    "orderId": 298,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:57"
+  },
+  {
+    "orderId": 299,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:58"
+  },
+  {
+    "orderId": 300,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:04:59"
+  },
+  {
+    "orderId": 301,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:00"
+  },
+  {
+    "orderId": 302,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:01"
+  },
+  {
+    "orderId": 303,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:02"
+  },
+  {
+    "orderId": 304,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:03"
+  },
+  {
+    "orderId": 305,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:04"
+  },
+  {
+    "orderId": 306,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:05"
+  },
+  {
+    "orderId": 307,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:06"
+  },
+  {
+    "orderId": 308,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:07"
+  },
+  {
+    "orderId": 309,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:08"
+  },
+  {
+    "orderId": 310,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:09"
+  },
+  {
+    "orderId": 311,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:10"
+  },
+  {
+    "orderId": 312,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:11"
+  },
+  {
+    "orderId": 313,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:12"
+  },
+  {
+    "orderId": 314,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:13"
+  },
+  {
+    "orderId": 315,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:14"
+  },
+  {
+    "orderId": 316,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:15"
+  },
+  {
+    "orderId": 317,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:16"
+  },
+  {
+    "orderId": 318,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:17"
+  },
+  {
+    "orderId": 319,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:18"
+  },
+  {
+    "orderId": 320,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:19"
+  },
+  {
+    "orderId": 321,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:20"
+  },
+  {
+    "orderId": 322,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:21"
+  },
+  {
+    "orderId": 323,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:22"
+  },
+  {
+    "orderId": 324,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:23"
+  },
+  {
+    "orderId": 325,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:24"
+  },
+  {
+    "orderId": 326,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:25"
+  },
+  {
+    "orderId": 327,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:26"
+  },
+  {
+    "orderId": 328,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:27"
+  },
+  {
+    "orderId": 329,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:28"
+  },
+  {
+    "orderId": 330,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:29"
+  },
+  {
+    "orderId": 331,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:30"
+  },
+  {
+    "orderId": 332,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:31"
+  },
+  {
+    "orderId": 333,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:32"
+  },
+  {
+    "orderId": 334,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:33"
+  },
+  {
+    "orderId": 335,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:34"
+  },
+  {
+    "orderId": 336,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:35"
+  },
+  {
+    "orderId": 337,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:36"
+  },
+  {
+    "orderId": 338,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:37"
+  },
+  {
+    "orderId": 339,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:38"
+  },
+  {
+    "orderId": 340,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:39"
+  },
+  {
+    "orderId": 341,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:40"
+  },
+  {
+    "orderId": 342,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:41"
+  },
+  {
+    "orderId": 343,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:42"
+  },
+  {
+    "orderId": 344,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:43"
+  },
+  {
+    "orderId": 345,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:44"
+  },
+  {
+    "orderId": 346,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:45"
+  },
+  {
+    "orderId": 347,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:46"
+  },
+  {
+    "orderId": 348,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:47"
+  },
+  {
+    "orderId": 349,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:48"
+  },
+  {
+    "orderId": 350,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:49"
+  },
+  {
+    "orderId": 351,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:50"
+  },
+  {
+    "orderId": 352,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:51"
+  },
+  {
+    "orderId": 353,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:52"
+  },
+  {
+    "orderId": 354,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:53"
+  },
+  {
+    "orderId": 355,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:54"
+  },
+  {
+    "orderId": 356,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:55"
+  },
+  {
+    "orderId": 357,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:56"
+  },
+  {
+    "orderId": 358,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:57"
+  },
+  {
+    "orderId": 359,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:58"
+  },
+  {
+    "orderId": 360,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:05:59"
+  },
+  {
+    "orderId": 361,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:00"
+  },
+  {
+    "orderId": 362,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:01"
+  },
+  {
+    "orderId": 363,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:02"
+  },
+  {
+    "orderId": 364,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:03"
+  },
+  {
+    "orderId": 365,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:04"
+  },
+  {
+    "orderId": 366,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:05"
+  },
+  {
+    "orderId": 367,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:06"
+  },
+  {
+    "orderId": 368,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:07"
+  },
+  {
+    "orderId": 369,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:08"
+  },
+  {
+    "orderId": 370,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:09"
+  },
+  {
+    "orderId": 371,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:10"
+  },
+  {
+    "orderId": 372,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:11"
+  },
+  {
+    "orderId": 373,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:12"
+  },
+  {
+    "orderId": 374,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:13"
+  },
+  {
+    "orderId": 375,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:14"
+  },
+  {
+    "orderId": 376,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:15"
+  },
+  {
+    "orderId": 377,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:16"
+  },
+  {
+    "orderId": 378,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:17"
+  },
+  {
+    "orderId": 379,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:18"
+  },
+  {
+    "orderId": 380,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:19"
+  },
+  {
+    "orderId": 381,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:20"
+  },
+  {
+    "orderId": 382,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:21"
+  },
+  {
+    "orderId": 383,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:22"
+  },
+  {
+    "orderId": 384,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:23"
+  },
+  {
+    "orderId": 385,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:24"
+  },
+  {
+    "orderId": 386,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:25"
+  },
+  {
+    "orderId": 387,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:26"
+  },
+  {
+    "orderId": 388,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:27"
+  },
+  {
+    "orderId": 389,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:28"
+  },
+  {
+    "orderId": 390,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:29"
+  },
+  {
+    "orderId": 391,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:30"
+  },
+  {
+    "orderId": 392,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:31"
+  },
+  {
+    "orderId": 393,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:32"
+  },
+  {
+    "orderId": 394,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:33"
+  },
+  {
+    "orderId": 395,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:34"
+  },
+  {
+    "orderId": 396,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:35"
+  },
+  {
+    "orderId": 397,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:36"
+  },
+  {
+    "orderId": 398,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:37"
+  },
+  {
+    "orderId": 399,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:38"
+  },
+  {
+    "orderId": 400,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:39"
+  },
+  {
+    "orderId": 401,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:40"
+  },
+  {
+    "orderId": 402,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:41"
+  },
+  {
+    "orderId": 403,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:42"
+  },
+  {
+    "orderId": 404,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:43"
+  },
+  {
+    "orderId": 405,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:44"
+  },
+  {
+    "orderId": 406,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:45"
+  },
+  {
+    "orderId": 407,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:46"
+  },
+  {
+    "orderId": 408,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:47"
+  },
+  {
+    "orderId": 409,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:48"
+  },
+  {
+    "orderId": 410,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:49"
+  },
+  {
+    "orderId": 411,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:50"
+  },
+  {
+    "orderId": 412,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:51"
+  },
+  {
+    "orderId": 413,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:52"
+  },
+  {
+    "orderId": 414,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:53"
+  },
+  {
+    "orderId": 415,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:54"
+  },
+  {
+    "orderId": 416,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:55"
+  },
+  {
+    "orderId": 417,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:56"
+  },
+  {
+    "orderId": 418,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:57"
+  },
+  {
+    "orderId": 419,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:58"
+  },
+  {
+    "orderId": 420,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:06:59"
+  },
+  {
+    "orderId": 421,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:00"
+  },
+  {
+    "orderId": 422,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:01"
+  },
+  {
+    "orderId": 423,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:02"
+  },
+  {
+    "orderId": 424,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:03"
+  },
+  {
+    "orderId": 425,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:04"
+  },
+  {
+    "orderId": 426,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:05"
+  },
+  {
+    "orderId": 427,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:06"
+  },
+  {
+    "orderId": 428,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:07"
+  },
+  {
+    "orderId": 429,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:08"
+  },
+  {
+    "orderId": 430,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:09"
+  },
+  {
+    "orderId": 431,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:10"
+  },
+  {
+    "orderId": 432,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:11"
+  },
+  {
+    "orderId": 433,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:12"
+  },
+  {
+    "orderId": 434,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:13"
+  },
+  {
+    "orderId": 435,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:14"
+  },
+  {
+    "orderId": 436,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:15"
+  },
+  {
+    "orderId": 437,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:16"
+  },
+  {
+    "orderId": 438,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:17"
+  },
+  {
+    "orderId": 439,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:18"
+  },
+  {
+    "orderId": 440,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:19"
+  },
+  {
+    "orderId": 441,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:20"
+  },
+  {
+    "orderId": 442,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:21"
+  },
+  {
+    "orderId": 443,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:22"
+  },
+  {
+    "orderId": 444,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:23"
+  },
+  {
+    "orderId": 445,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:24"
+  },
+  {
+    "orderId": 446,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:25"
+  },
+  {
+    "orderId": 447,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:26"
+  },
+  {
+    "orderId": 448,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:27"
+  },
+  {
+    "orderId": 449,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:28"
+  },
+  {
+    "orderId": 450,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:29"
+  },
+  {
+    "orderId": 451,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:30"
+  },
+  {
+    "orderId": 452,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:31"
+  },
+  {
+    "orderId": 453,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:32"
+  },
+  {
+    "orderId": 454,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:33"
+  },
+  {
+    "orderId": 455,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:34"
+  },
+  {
+    "orderId": 456,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:35"
+  },
+  {
+    "orderId": 457,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:36"
+  },
+  {
+    "orderId": 458,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:37"
+  },
+  {
+    "orderId": 459,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:38"
+  },
+  {
+    "orderId": 460,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:39"
+  },
+  {
+    "orderId": 461,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:40"
+  },
+  {
+    "orderId": 462,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:41"
+  },
+  {
+    "orderId": 463,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:42"
+  },
+  {
+    "orderId": 464,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:43"
+  },
+  {
+    "orderId": 465,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:44"
+  },
+  {
+    "orderId": 466,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:45"
+  },
+  {
+    "orderId": 467,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:46"
+  },
+  {
+    "orderId": 468,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:47"
+  },
+  {
+    "orderId": 469,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:48"
+  },
+  {
+    "orderId": 470,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:49"
+  },
+  {
+    "orderId": 471,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:50"
+  },
+  {
+    "orderId": 472,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:51"
+  },
+  {
+    "orderId": 473,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:52"
+  },
+  {
+    "orderId": 474,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:53"
+  },
+  {
+    "orderId": 475,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:54"
+  },
+  {
+    "orderId": 476,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:55"
+  },
+  {
+    "orderId": 477,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:56"
+  },
+  {
+    "orderId": 478,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:57"
+  },
+  {
+    "orderId": 479,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:58"
+  },
+  {
+    "orderId": 480,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:07:59"
+  },
+  {
+    "orderId": 481,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:00"
+  },
+  {
+    "orderId": 482,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:01"
+  },
+  {
+    "orderId": 483,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:02"
+  },
+  {
+    "orderId": 484,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:03"
+  },
+  {
+    "orderId": 485,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:04"
+  },
+  {
+    "orderId": 486,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:05"
+  },
+  {
+    "orderId": 487,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:06"
+  },
+  {
+    "orderId": 488,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:07"
+  },
+  {
+    "orderId": 489,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:08"
+  },
+  {
+    "orderId": 490,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:09"
+  },
+  {
+    "orderId": 491,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:10"
+  },
+  {
+    "orderId": 492,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:11"
+  },
+  {
+    "orderId": 493,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:12"
+  },
+  {
+    "orderId": 494,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:13"
+  },
+  {
+    "orderId": 495,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:14"
+  },
+  {
+    "orderId": 496,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:15"
+  },
+  {
+    "orderId": 497,
+    "locationId": "BLR-01",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:16"
+  },
+  {
+    "orderId": 498,
+    "locationId": "BLR-02",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:17"
+  },
+  {
+    "orderId": 499,
+    "locationId": "BLR-03",
+    "finalAmount": 291.75,
+    "orderType": "GENERAL",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:18"
+  },
+  {
+    "orderId": 500,
+    "locationId": "BLR-04",
+    "finalAmount": 236.75,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Masala dosa",
+        "count": 2,
+        "amount": 191.5
+      },
+      {
+        "item": "Filter coffee",
+        "count": 1,
+        "amount": 45.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:08:19"
+  }
+]
