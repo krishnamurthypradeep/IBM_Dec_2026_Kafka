@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
+import java.util.Map;
 import java.util.concurrent.CompletableFuture;
 
 @RestController
@@ -25,6 +26,30 @@ public class KafkaProducerApi {
     processOrders(@RequestBody List<Order> orders){
         return orderEventProducer
                 .publishASynchronouslyWithBatch(orders)
-                .thenApply(data -> ResponseEntity.ok().body(data.toString()));
+                .thenApply(data -> ResponseEntity.ok().body("Orders Acknowledged"));
+    }
+
+
+    @PostMapping("/without-batch")
+    public ResponseEntity<?> publishWithoutBatch(
+            @RequestBody List<Order> orders) {
+
+        long startTime = System.nanoTime();
+
+        orderEventProducer.publishWithoutBatch(orders);
+
+        double durationMs =
+                (System.nanoTime() - startTime) / 1_000_000.0;
+
+        double throughput =
+                orders.size() * 1000.0 / durationMs;
+
+        return ResponseEntity.ok(Map.of(
+                "mode", "WITHOUT_BATCH",
+                "totalOrders", orders.size(),
+                "durationMs", durationMs,
+                "throughputPerSecond", throughput,
+                "status", "SUCCESS"
+        ));
     }
 }
