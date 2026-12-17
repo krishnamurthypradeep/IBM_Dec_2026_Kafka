@@ -1,36 +1,25 @@
 package com.myapp.kafka.config;
 
-import org.apache.kafka.clients.admin.NewTopic;
-import org.apache.kafka.common.config.TopicConfig;
-import org.springframework.beans.factory.annotation.Value;
+import com.myapp.kafka.domain.Order;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.kafka.config.TopicBuilder;
+import org.springframework.kafka.config.ConcurrentKafkaListenerContainerFactory;
+import org.springframework.kafka.core.ConsumerFactory;
+import org.springframework.kafka.listener.ContainerProperties;
 
 @Configuration
 public class AppConfig {
-    @Value("${app.kafka.topic.orders}")
-    private String topicName;
 
-    @Value("${app.kafka.topic.partitions}")
-    private int partitions;
+    @Bean
+    ConcurrentKafkaListenerContainerFactory<Integer, Order> processKafkaListenerFactory(
+            ConsumerFactory<Integer,Order> consumerFactory){
 
-    @Value("${app.kafka.topic.replicas}")
-    private int replicas;
-
-
-    //kafka-topics --bootstrap-server localhost:9092 \
-    //  --create \
-    //  --topic "$topicName" \
-    //  --partitions "$partitions" \
-    //  --replication-factor "$replicas" \
-    //  --config min.insync.replicas=2
-    //@Bean
-    NewTopic orderTopic(){
-      return TopicBuilder.name(topicName)
-              .partitions(partitions)
-              .replicas(replicas)
-              .config(TopicConfig.MIN_IN_SYNC_REPLICAS_CONFIG,"2").build();
+        var factory = new ConcurrentKafkaListenerContainerFactory<Integer, Order>();
+        factory.setConsumerFactory(consumerFactory);
+        factory.setBatchListener(true);
+        //factory.getContainerProperties().setAckMode(ContainerProperties.AckMode.BATCH);
+        factory.getContainerProperties().setAckMode(ContainerProperties.AckMode.MANUAL_IMMEDIATE);
+        //factory.getContainerProperties().setConsumerRebalanceListener(rebalanceListener);
+        return factory;
     }
-
 }
