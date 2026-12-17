@@ -78,7 +78,7 @@ public class OrderEventProducer {
                                 long queuedAt = System.nanoTime();
 
                                 return kafkaTemplate
-                                        .sendDefault(order.orderId(), json)
+                                        .sendDefault(0,order.orderId(), json)
                                         .whenCompleteAsync((result, exception) -> {
                                             long completedAt = System.nanoTime();
                                             long startedAt = System.nanoTime();
@@ -137,8 +137,39 @@ public class OrderEventProducer {
                             }
                         }).toList();
 
-        return CompletableFuture.allOf(
-                sends.toArray(CompletableFuture[]::new));
+        return CompletableFuture.allOf(sends.toArray(CompletableFuture[]::new))
+                .thenRunAsync(() -> kafkaTemplate.metrics().forEach((name, metric) -> {
+                    if ("producer-metrics".equals(name.group())
+                            && "records-per-request-avg".equals(name.name())) {
+                        System.out.printf("records-per-request-avg = %.2f%n",
+                                ((Number) metric.metricValue()).doubleValue());
+                    }
+                }));
+    }
+
+    public void publishWithoutBatch(List<Order> orders) {
+
+        for (Order order : orders) {
+
+            try {
+
+                String message =
+                        objectMapper.writeValueAsString(order);
+
+                kafkaTemplate.sendDefault(
+
+                        order.orderId(),
+                        message
+                ).join();
+
+            } catch (Exception e) {
+
+                throw new RuntimeException(
+                        "Failed to publish order: "
+                                + order.orderId(), e
+                );
+            }
+        }
     }
 
 private Throwable getRootCause(Throwable exception) {
