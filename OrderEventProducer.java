@@ -9,6 +9,7 @@ import org.springframework.kafka.support.SendResult;
 import org.springframework.stereotype.Component;
 import tools.jackson.databind.ObjectMapper;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutionException;
@@ -170,6 +171,41 @@ public class OrderEventProducer {
                 );
             }
         }
+    }
+
+    public void publishWithBatch(List<Order> orders) {
+
+        List<CompletableFuture<?>> futures =
+                new ArrayList<>();
+
+        for (Order order : orders) {
+
+            try {
+
+                String message =
+                        objectMapper.writeValueAsString(order);
+
+                CompletableFuture<?> future =
+                        kafkaTemplate.sendDefault(
+
+                                order.orderId(),
+                                message
+                        );
+
+                futures.add(future);
+
+            } catch (Exception e) {
+
+                throw new RuntimeException(
+                        "Failed to publish order: "
+                                + order.orderId(), e
+                );
+            }
+        }
+
+        CompletableFuture.allOf(
+                futures.toArray(CompletableFuture[]::new)
+        ).join();
     }
 
 private Throwable getRootCause(Throwable exception) {

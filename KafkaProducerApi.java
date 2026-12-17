@@ -52,4 +52,26 @@ public class KafkaProducerApi {
                 "status", "SUCCESS"
         ));
     }
+    @PostMapping("/with-batch")
+    public ResponseEntity<?> publishWithBatch(
+            @RequestBody List<Order> orders) {
+
+        long startTime = System.nanoTime();
+
+        orderEventProducer.publishWithBatch(orders);
+
+        double durationMs =
+                (System.nanoTime() - startTime) / 1_000_000.0;
+
+        double throughput =
+                orders.size() * 1000.0 / durationMs;
+
+        return ResponseEntity.ok(Map.of(
+                "mode", "WITH_BATCH",
+                "totalOrders", orders.size(),
+                "durationMs", durationMs,
+                "throughputPerSecond", throughput,
+                "status", "SUCCESS"
+        ));
+    }
 }
