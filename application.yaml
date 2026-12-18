@@ -1,44 +1,42 @@
 spring:
   application:
-    name: kafka-consumer-demo
+    name: kafka-streams-demo
+
   kafka:
     bootstrap-servers:
       - localhost:19092
       - localhost:19093
       - localhost:19094
-    #template:
-    #  default-topic: orders-topic
-    consumer:
-      key-deserializer: org.apache.kafka.common.serialization.IntegerDeserializer
-      value-deserializer: org.springframework.kafka.support.serializer.JacksonJsonDeserializer
 
-
-     # batch-size: 32768
-      enable-auto-commit: false
-
-      auto-offset-reset: earliest
-      fetch-min-size: 100KB
-      fetch-max-wait: 5000
-      session-timeout-ms: 10000
-      max-partition-fetch-bytes: 1MB
+    streams:
+      application-id: orders-group
+      replication-factor: 3
+      state-dir: /tmp/kafka-streams/orders-A-streams
 
       properties:
+        default.key.serde: org.apache.kafka.common.serialization.Serdes$IntegerSerde
+
+        default.value.serde: org.springframework.kafka.support.serializer.JacksonJsonSerde
+
         spring.json.value.default.type: com.myapp.kafka.domain.Order
         spring.json.trusted.packages: com.myapp.kafka.domain
-        spring.json.type.headers: false
-        partition.assignment.strategy: org.apache.kafka.clients.consumer.RangeAssignor
+        spring.json.use.type.headers: false
 
-      group-id: manual-commit-v1
-      max-poll-records: 10
+        auto.offset.reset: earliest
 
+        num.stream.threads: 1
+        processing.guarantee: at_least_once
+        commit.interval.ms: 1000
 
-    listener:
-      type: batch
-      ack-mode: manual
-
+        consumer.fetch.min.bytes: 1
+        consumer.fetch.max.wait.ms: 500
+        consumer.max.partition.fetch.bytes: 1048576
 
 server:
   port: 0
+
 logging:
   level:
     org.apache.kafka.clients.consumer.ConsumerConfig: INFO
+    org.apache.kafka.streams.StreamsConfig: INFO
+    org.apache.kafka.streams: INFO
