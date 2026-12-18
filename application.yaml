@@ -35,6 +35,17 @@ spring:
 server:
   port: 0
 
+  port: 8888
+app:
+  kafka:
+    topic:
+      orders: orders-with-batch
+      general-orders: general-orders
+      restaurant-orders: restaurant-orders
+
+      partitions: 3
+      replicas: 3
+
 logging:
   level:
     org.apache.kafka.clients.consumer.ConsumerConfig: INFO
