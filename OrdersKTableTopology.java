@@ -17,48 +17,60 @@ import org.springframework.kafka.support.serializer.JacksonJsonSerde;
 @EnableKafkaStreams
 public class OrdersKTableTopology {
 
+    public static final String STORE_NAME =
+            "orders-current-state-store";
+
     @Value("${app.kafka.topic.orders}")
     private String ordersTopic;
 
     @Value("${app.kafka.topic.latest-orders}")
     private String latestOrdersTopic;
 
-
     @Bean
-    KTable<Integer, Order>  ordersTable(StreamsBuilder streamsBuilder){
+    KTable<Integer, Order> ordersTable(
+            StreamsBuilder streamsBuilder) {
+
         Serde<Integer> integerSerde = Serdes.Integer();
+
         JacksonJsonSerde<Order> orderSerde =
                 new JacksonJsonSerde<>(Order.class)
                         .ignoreTypeHeaders()
                         .noTypeInfo();
-        KTable<Integer,Order> ordersTable=
-                streamsBuilder.table(ordersTopic,
-                        Consumed.with(integerSerde, orderSerde));
 
-        // RocksDB
-        // Peristent State Store
-        Materialized.<Integer,Order, KeyValueStore<Bytes,byte[]>>
-                as("orders-current-state-store")
-                .withKeySerde(integerSerde)
-                .withValueSerde(orderSerde);
-        // Data in the table convert all the changes as events
-        ordersTable.toStream()
-                .peek((key,order) ->    {
-                   if(order == null){
-                       System.out.printf(
-                               "KTABLE DELETE: OrderId=%s%n",
-                               key
-                       );
-                   }else {
+        // Create KTable with named persistent RocksDB store
 
-                       System.out.printf(
-                               "KTABLE UPSERT: OrderId=%s Amount=%s%n",
-                               key,
-                               order.finalAmount()
-                       );
-                   }
-                }).to(latestOrdersTopic, Produced.with(integerSerde, orderSerde));
-     return ordersTable;
+        KTable<Integer, Order> ordersTable =
+                streamsBuilder.table(
+                        ordersTopic,
+                        Consumed.with(integerSerde, orderSerde),
+
+                        Materialized
+                                .<Integer, Order,
+                                        KeyValueStore<Bytes, byte[]>>
+                                        as(STORE_NAME)
+                                .withKeySerde(integerSerde)
+                                .withValueSerde(orderSerde)
+                );
+
+        // Convert KTable changes into events
+
+        KStream<Integer, Order> tableChanges =
+                ordersTable.toStream();
+
+        // Print table changes
+
+        tableChanges.print(
+                Printed.<Integer, Order>toSysOut()
+                        .withLabel("KTABLE")
+        );
+
+        // Publish table changes
+
+        tableChanges.to(
+                latestOrdersTopic,
+                Produced.with(integerSerde, orderSerde)
+        );
+
+        return ordersTable;
     }
-
 }
