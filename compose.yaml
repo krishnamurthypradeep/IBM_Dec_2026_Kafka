@@ -1,10 +1,14 @@
+name: postgres-kafka-elasticsearch-cdc
+
 services:
   controller1:
     image: confluentinc/cp-kafka:7.6.0
     container_name: controller1
     hostname: controller1
+    user: "0"
     restart: unless-stopped
     environment:
+      KAFKA_HEAP_OPTS: "-Xms256M -Xmx512M"
       CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
       KAFKA_NODE_ID: 1
       KAFKA_PROCESS_ROLES: controller
@@ -14,16 +18,17 @@ services:
       KAFKA_INTER_BROKER_LISTENER_NAME: BROKER
       KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,BROKER:PLAINTEXT
       KAFKA_LOG_DIRS: /var/lib/kafka/data
-      KAFKA_HEAP_OPTS: -Xms256M -Xmx512M
     volumes:
-    - controller1-data:/var/lib/kafka/data
-    user: '0'
+      - controller1-data:/var/lib/kafka/data
+
   controller2:
     image: confluentinc/cp-kafka:7.6.0
     container_name: controller2
     hostname: controller2
+    user: "0"
     restart: unless-stopped
     environment:
+      KAFKA_HEAP_OPTS: "-Xms256M -Xmx512M"
       CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
       KAFKA_NODE_ID: 2
       KAFKA_PROCESS_ROLES: controller
@@ -33,16 +38,17 @@ services:
       KAFKA_INTER_BROKER_LISTENER_NAME: BROKER
       KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,BROKER:PLAINTEXT
       KAFKA_LOG_DIRS: /var/lib/kafka/data
-      KAFKA_HEAP_OPTS: -Xms256M -Xmx512M
     volumes:
-    - controller2-data:/var/lib/kafka/data
-    user: '0'
+      - controller2-data:/var/lib/kafka/data
+
   controller3:
     image: confluentinc/cp-kafka:7.6.0
     container_name: controller3
     hostname: controller3
+    user: "0"
     restart: unless-stopped
     environment:
+      KAFKA_HEAP_OPTS: "-Xms256M -Xmx512M"
       CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
       KAFKA_NODE_ID: 3
       KAFKA_PROCESS_ROLES: controller
@@ -52,16 +58,23 @@ services:
       KAFKA_INTER_BROKER_LISTENER_NAME: BROKER
       KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,BROKER:PLAINTEXT
       KAFKA_LOG_DIRS: /var/lib/kafka/data
-      KAFKA_HEAP_OPTS: -Xms256M -Xmx512M
     volumes:
-    - controller3-data:/var/lib/kafka/data
-    user: '0'
+      - controller3-data:/var/lib/kafka/data
+
   kafka1:
     image: confluentinc/cp-kafka:7.6.0
     container_name: kafka1
     hostname: kafka1
+    user: "0"
     restart: unless-stopped
+    depends_on:
+      - controller1
+      - controller2
+      - controller3
+    ports:
+      - "127.0.0.1:19092:19092"
     environment:
+      KAFKA_HEAP_OPTS: "-Xms512M -Xmx768M"
       CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
       KAFKA_NODE_ID: 4
       KAFKA_PROCESS_ROLES: broker
@@ -79,36 +92,29 @@ services:
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 3
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 2
       KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
-      KAFKA_HEAP_OPTS: -Xms512M -Xmx1G
-    ports:
-    - 19092:19092
-    depends_on:
-      controller1:
-        condition: service_started
-      controller2:
-        condition: service_started
-      controller3:
-        condition: service_started
     healthcheck:
-      test:
-      - CMD
-      - kafka-topics
-      - --bootstrap-server
-      - localhost:9092
-      - --list
-      interval: 15s
+      test: ["CMD-SHELL", "kafka-topics --bootstrap-server localhost:9092 --list >/dev/null 2>&1"]
+      interval: 10s
       timeout: 15s
-      retries: 30
-      start_period: 60s
+      retries: 18
+      start_period: 30s
     volumes:
-    - kafka1-data:/var/lib/kafka/data
-    user: '0'
+      - kafka1-data:/var/lib/kafka/data
+
   kafka2:
     image: confluentinc/cp-kafka:7.6.0
     container_name: kafka2
     hostname: kafka2
+    user: "0"
     restart: unless-stopped
+    depends_on:
+      - controller1
+      - controller2
+      - controller3
+    ports:
+      - "127.0.0.1:19093:19093"
     environment:
+      KAFKA_HEAP_OPTS: "-Xms512M -Xmx768M"
       CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
       KAFKA_NODE_ID: 5
       KAFKA_PROCESS_ROLES: broker
@@ -126,36 +132,29 @@ services:
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 3
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 2
       KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
-      KAFKA_HEAP_OPTS: -Xms512M -Xmx1G
-    ports:
-    - 19093:19093
-    depends_on:
-      controller1:
-        condition: service_started
-      controller2:
-        condition: service_started
-      controller3:
-        condition: service_started
     healthcheck:
-      test:
-      - CMD
-      - kafka-topics
-      - --bootstrap-server
-      - localhost:9092
-      - --list
-      interval: 15s
+      test: ["CMD-SHELL", "kafka-topics --bootstrap-server localhost:9092 --list >/dev/null 2>&1"]
+      interval: 10s
       timeout: 15s
-      retries: 30
-      start_period: 60s
+      retries: 18
+      start_period: 30s
     volumes:
-    - kafka2-data:/var/lib/kafka/data
-    user: '0'
+      - kafka2-data:/var/lib/kafka/data
+
   kafka3:
     image: confluentinc/cp-kafka:7.6.0
     container_name: kafka3
     hostname: kafka3
+    user: "0"
     restart: unless-stopped
+    depends_on:
+      - controller1
+      - controller2
+      - controller3
+    ports:
+      - "127.0.0.1:19094:19094"
     environment:
+      KAFKA_HEAP_OPTS: "-Xms512M -Xmx768M"
       CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
       KAFKA_NODE_ID: 6
       KAFKA_PROCESS_ROLES: broker
@@ -173,188 +172,284 @@ services:
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 3
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 2
       KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
-      KAFKA_HEAP_OPTS: -Xms512M -Xmx1G
-    ports:
-    - 19094:19094
-    depends_on:
-      controller1:
-        condition: service_started
-      controller2:
-        condition: service_started
-      controller3:
-        condition: service_started
     healthcheck:
-      test:
-      - CMD
-      - kafka-topics
-      - --bootstrap-server
-      - localhost:9092
-      - --list
-      interval: 15s
+      test: ["CMD-SHELL", "kafka-topics --bootstrap-server localhost:9092 --list >/dev/null 2>&1"]
+      interval: 10s
       timeout: 15s
-      retries: 30
-      start_period: 60s
+      retries: 18
+      start_period: 30s
     volumes:
-    - kafka3-data:/var/lib/kafka/data
-    user: '0'
+      - kafka3-data:/var/lib/kafka/data
+
   schema-registry:
     image: confluentinc/cp-schema-registry:7.6.0
     container_name: schema-registry
-    hostname: schema-registry
+    user: "0"
     restart: unless-stopped
+    depends_on:
+      - kafka1
+      - kafka2
+      - kafka3
+    ports:
+      - "127.0.0.1:8081:8081"
     environment:
       SCHEMA_REGISTRY_HOST_NAME: schema-registry
       SCHEMA_REGISTRY_LISTENERS: http://0.0.0.0:8081
       SCHEMA_REGISTRY_KAFKASTORE_BOOTSTRAP_SERVERS: PLAINTEXT://kafka1:9092,PLAINTEXT://kafka2:9092,PLAINTEXT://kafka3:9092
-      SCHEMA_REGISTRY_HEAP_OPTS: -Xms256M -Xmx512M
-    ports:
-    - 8081:8081
-    depends_on:
-      kafka1:
-        condition: service_healthy
-      kafka2:
-        condition: service_healthy
-      kafka3:
-        condition: service_healthy
-    healthcheck:
-      test:
-      - CMD
-      - curl
-      - -fsS
-      - http://localhost:8081/subjects
-      interval: 15s
-      timeout: 15s
-      retries: 30
-      start_period: 60s
+
   rest-proxy:
     image: confluentinc/cp-kafka-rest:7.6.0
     container_name: rest-proxy
-    hostname: rest-proxy
+    user: "0"
     restart: unless-stopped
+    depends_on:
+      - kafka1
+      - kafka2
+      - kafka3
+      - schema-registry
+    ports:
+      - "127.0.0.1:8082:8082"
     environment:
       KAFKA_REST_BOOTSTRAP_SERVERS: PLAINTEXT://kafka1:9092,PLAINTEXT://kafka2:9092,PLAINTEXT://kafka3:9092
       KAFKA_REST_HOST_NAME: rest-proxy
       KAFKA_REST_LISTENERS: http://0.0.0.0:8082
       KAFKA_REST_SCHEMA_REGISTRY_URL: http://schema-registry:8081
-      KAFKAREST_HEAP_OPTS: -Xms256M -Xmx512M
-    ports:
-    - 8082:8082
-    depends_on:
-      kafka1:
-        condition: service_healthy
-      kafka2:
-        condition: service_healthy
-      kafka3:
-        condition: service_healthy
-      schema-registry:
-        condition: service_healthy
+
+  # PostgreSQL CDC source: logical WAL and demo table.
   postgres:
     image: postgres:15
     container_name: postgres
     hostname: postgres
     restart: unless-stopped
+    command:
+      - postgres
+      - -c
+      - wal_level=logical
+      - -c
+      - max_replication_slots=10
+      - -c
+      - max_wal_senders=10
     environment:
       POSTGRES_USER: kafka
       POSTGRES_PASSWORD: kafka
       POSTGRES_DB: kafka_demo
     ports:
-    - 5432:5432
+      - "127.0.0.1:5432:5432"
     healthcheck:
-      test:
-      - CMD
-      - pg_isready
-      - -U
-      - kafka
-      - -d
-      - kafka_demo
-      interval: 15s
-      timeout: 15s
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U kafka -d kafka_demo"]
+      interval: 5s
+      timeout: 5s
       retries: 30
-      start_period: 60s
     volumes:
-    - pgdata:/var/lib/postgresql/data
-    command:
-    - postgres
-    - -c
-    - wal_level=logical
+      - pgdata:/var/lib/postgresql/data
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+
+  # Elasticsearch 8.x: sink destination. Security is disabled ONLY for this local lab.
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:${ELASTIC_VERSION:-8.17.4}
+    container_name: elasticsearch
+    hostname: elasticsearch
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:9200:9200"
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      xpack.security.enrollment.enabled: "false"
+      ES_JAVA_OPTS: "-Xms512m -Xmx512m"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:9200/_cluster/health >/dev/null"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 30s
+    volumes:
+      - elasticsearch8_data:/usr/share/elasticsearch/data
+
+  # Kafka Connect: built-in Debezium PostgreSQL source + installed Elasticsearch sink.
   kafka-connect:
-    image: confluentinc/cp-kafka-connect:7.6.0
+    build:
+      context: ./kafka-connect
+      args:
+        CONFLUENT_PLATFORM_VERSION: "8.3.0"
+        DEBEZIUM_VERSION: "3.6"
+        ELASTICSEARCH_CONNECTOR_VERSION: "15.1.3"
+    image: local/debezium-connect-elasticsearch:3.6-15.1.3
     container_name: kafka-connect
     hostname: kafka-connect
     restart: unless-stopped
-    environment:
-      CONNECT_BOOTSTRAP_SERVERS: kafka1:9092,kafka2:9092,kafka3:9092
-      CONNECT_LISTENERS: http://0.0.0.0:8083
-      CONNECT_REST_ADVERTISED_HOST_NAME: kafka-connect
-      CONNECT_REST_ADVERTISED_PORT: 8083
-      CONNECT_GROUP_ID: kafka-connect-group
-      CONNECT_CONFIG_STORAGE_TOPIC: connect-configs
-      CONNECT_OFFSET_STORAGE_TOPIC: connect-offsets
-      CONNECT_STATUS_STORAGE_TOPIC: connect-status
-      CONNECT_CONFIG_STORAGE_REPLICATION_FACTOR: 3
-      CONNECT_OFFSET_STORAGE_REPLICATION_FACTOR: 3
-      CONNECT_STATUS_STORAGE_REPLICATION_FACTOR: 3
-      CONNECT_KEY_CONVERTER: org.apache.kafka.connect.json.JsonConverter
-      CONNECT_VALUE_CONVERTER: org.apache.kafka.connect.json.JsonConverter
-      CONNECT_PLUGIN_PATH: /usr/share/java,/usr/share/confluent-hub-components,/etc/kafka-connect/jars
-      KAFKA_HEAP_OPTS: -Xms256M -Xmx1G
     ports:
-    - 8083:8083
+      - "127.0.0.1:8083:8083"
+    environment:
+      BOOTSTRAP_SERVERS: kafka1:9092,kafka2:9092,kafka3:9092
+      GROUP_ID: kafka-connect-group
+      CONFIG_STORAGE_TOPIC: connect-configs
+      OFFSET_STORAGE_TOPIC: connect-offsets
+      STATUS_STORAGE_TOPIC: connect-status
+      CONFIG_STORAGE_REPLICATION_FACTOR: 3
+      OFFSET_STORAGE_REPLICATION_FACTOR: 3
+      STATUS_STORAGE_REPLICATION_FACTOR: 3
+      KEY_CONVERTER: org.apache.kafka.connect.json.JsonConverter
+      VALUE_CONVERTER: org.apache.kafka.connect.json.JsonConverter
+      KEY_CONVERTER_SCHEMAS_ENABLE: "false"
+      VALUE_CONVERTER_SCHEMAS_ENABLE: "false"
+      KAFKA_CONNECT_PLUGINS_DIR: /kafka/connect
+      ADVERTISED_HOST_NAME: kafka-connect
+      KAFKA_HEAP_OPTS: "-Xms512M -Xmx1024M"
     depends_on:
       kafka1:
         condition: service_healthy
       kafka2:
         condition: service_healthy
       kafka3:
-        condition: service_healthy
-      schema-registry:
         condition: service_healthy
       postgres:
         condition: service_healthy
-    healthcheck:
-      test:
-      - CMD
-      - curl
-      - -fsS
-      - http://localhost:8083/connectors
-      interval: 15s
-      timeout: 15s
-      retries: 30
-      start_period: 60s
+      elasticsearch:
+        condition: service_healthy
+
+  kibana:
+    image: docker.elastic.co/kibana/kibana:${ELASTIC_VERSION:-8.17.4}
+    container_name: kibana
+    hostname: kibana
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5601:5601"
+    environment:
+      ELASTICSEARCH_HOSTS: http://elasticsearch:9200
+      SERVER_HOST: 0.0.0.0
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+
+  # Optional disaster recovery cluster (not required for CDC).
+  kafka-dr1:
+    profiles: ["dr"]
+    image: confluentinc/cp-kafka:7.6.0
+    container_name: kafka-dr1
+    hostname: kafka-dr1
+    user: "0"
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:29092:29092"
+
+    environment:
+      CLUSTER_ID: N2Y5ZDU4YjQ3YzE2NDM1YQ
+
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka-dr1:29093
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: BROKER:PLAINTEXT,EXTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT
+
+      KAFKA_LISTENERS: BROKER://0.0.0.0:9092,EXTERNAL://0.0.0.0:29092,CONTROLLER://0.0.0.0:29093
+
+      KAFKA_ADVERTISED_LISTENERS: BROKER://kafka-dr1:9092,EXTERNAL://localhost:29092
+
+      KAFKA_INTER_BROKER_LISTENER_NAME: BROKER
+
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_DEFAULT_REPLICATION_FACTOR: 1
+      KAFKA_MIN_INSYNC_REPLICAS: 1
+
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+
+      KAFKA_HEAP_OPTS: "-Xms512M -Xmx512M"
+
     volumes:
-    - ./connect-plugins:/etc/kafka-connect/jars:Z
-    user: '0'
+      - kafka-dr1-data:/var/lib/kafka/data
+
+    # ==========================================
+  # KAFKA MIRRORMAKER 2
+  # ==========================================
+
+  mirror-maker:
+    profiles: ["mirror"]
+    image: confluentinc/cp-kafka:7.6.0
+    container_name: mirror-maker
+    hostname: mirror-maker
+    user: "0"
+    restart: unless-stopped
+
+    depends_on:
+      - kafka1
+      - kafka2
+      - kafka3
+      - kafka-dr1
+
+    environment:
+      KAFKA_HEAP_OPTS: "-Xms256M -Xmx512M"
+
+    volumes:
+      - ./mm2.properties:/etc/kafka/mm2.properties:ro
+
+    entrypoint:
+      - /bin/bash
+      - -c
+
+    command:
+      - |
+        if command -v connect-mirror-maker >/dev/null 2>&1; then
+          exec connect-mirror-maker /etc/kafka/mm2.properties
+        elif command -v connect-mirror-maker.sh >/dev/null 2>&1; then
+          exec connect-mirror-maker.sh /etc/kafka/mm2.properties
+        else
+          echo "MirrorMaker 2 executable not found"
+          exit 1
+        fi    
   kafka-ui:
     image: public.ecr.aws/kafbat/kafka-ui:latest
     container_name: kafka-ui
-    hostname: kafka-ui
+    user: "0"
     restart: unless-stopped
-    environment:
-      DYNAMIC_CONFIG_ENABLED: 'true'
-      KAFKA_CLUSTERS_0_NAME: local-kraft-dedicated
-      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka1:9092,kafka2:9092,kafka3:9092
-      KAFKA_CLUSTERS_0_SCHEMAREGISTRY: http://schema-registry:8081
-      KAFKA_CLUSTERS_0_KAFKACONNECT_0_NAME: connect
-      KAFKA_CLUSTERS_0_KAFKACONNECT_0_ADDRESS: http://kafka-connect:8083
-      JAVA_TOOL_OPTIONS: -Xms256M -Xmx512M
-    ports:
-    - 8080:8080
+
     depends_on:
-      kafka1:
-        condition: service_healthy
-      kafka2:
-        condition: service_healthy
-      kafka3:
-        condition: service_healthy
-      schema-registry:
-        condition: service_healthy
-      kafka-connect:
-        condition: service_healthy
+      - kafka1
+      - kafka2
+      - kafka3
+      - schema-registry
+      - kafka-connect
+
+    ports:
+      - "127.0.0.1:8080:8080"
+
+    environment:
+      DYNAMIC_CONFIG_ENABLED: "true"
+
+      # Primary Cluster
+      KAFKA_CLUSTERS_0_NAME: local-kraft-dedicated
+
+      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka1:9092,kafka2:9092,kafka3:9092
+
+      KAFKA_CLUSTERS_0_SCHEMAREGISTRY: http://schema-registry:8081
+
+      KAFKA_CLUSTERS_0_KAFKACONNECT_0_NAME: connect
+
+      KAFKA_CLUSTERS_0_KAFKACONNECT_0_ADDRESS: http://kafka-connect:8083
+
+      # To display the optional DR cluster, use compose.dr.yaml.
+
 volumes:
-  controller1-data: {}
-  controller2-data: {}
-  controller3-data: {}
-  kafka1-data: {}
-  kafka2-data: {}
-  kafka3-data: {}
-  pgdata: {}
+  controller1-data:
+  controller2-data:
+  controller3-data:
+
+  kafka1-data:
+  kafka2-data:
+  kafka3-data:
+
+  pgdata:
+  elasticsearch8_data:
+
+  # New destination cluster
+  kafka-dr1-data:
