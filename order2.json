@@ -1,0 +1,21 @@
+[
+  {
+    "orderId": 102,
+    "locationId": "BLR-01",
+    "finalAmount": 1000,
+    "orderType": "RESTAURANT",
+    "orderLineItems": [
+      {
+        "item": "Notebook",
+        "count": 2,
+        "amount": 171.5
+      },
+      {
+        "item": "Pen set",
+        "count": 1,
+        "amount": 120.25
+      }
+    ],
+    "orderedDateTime": "2026-12-16T09:00:00"
+  }
+]
